@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these figures, please cite them as below."
+type: dataset
+title: "Licensed Immigration Advisers in New Zealand, 2026"
+authors:
+  - family-names: Errotabehere
+    given-names: Xabi
+    affiliation: Visa Pilot
+doi: 10.5281/zenodo.23790270
+url: "https://visapilot.nz/guides/licensed-immigration-advisers-nz"
+license: CC-BY-4.0
+date-released: 2026-12-22
+keywords:
+  - immigration advisers
+  - New Zealand
+  - IAA
+  - immigration
+  - open data

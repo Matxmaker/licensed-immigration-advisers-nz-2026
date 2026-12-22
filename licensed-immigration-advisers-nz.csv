@@ -1,0 +1,129 @@
+# Licensed immigration advisers in New Zealand, IAA register as of 2026-11-30. Visa Pilot, https://visapilot.nz/guides/licensed-immigration-advisers-nz. CC BY 4.0
+section,item,count,share_percent,base
+licence_type,full,1485,83,1796 licensed advisers
+licence_type,provisional,306,17,1796 licensed advisers
+licence_type,limited,5,0,1796 licensed advisers
+first_licensed,2008,46,3,1796 licensed advisers
+first_licensed,2009,105,6,1796 licensed advisers
+first_licensed,2010,65,4,1796 licensed advisers
+first_licensed,2011,32,2,1796 licensed advisers
+first_licensed,2012,55,3,1796 licensed advisers
+first_licensed,2013,56,3,1796 licensed advisers
+first_licensed,2014,75,4,1796 licensed advisers
+first_licensed,2015,109,6,1796 licensed advisers
+first_licensed,2016,89,5,1796 licensed advisers
+first_licensed,2017,86,5,1796 licensed advisers
+first_licensed,2018,76,4,1796 licensed advisers
+first_licensed,2019,93,5,1796 licensed advisers
+first_licensed,2020,72,4,1796 licensed advisers
+first_licensed,2021,83,5,1796 licensed advisers
+first_licensed,2022,67,4,1796 licensed advisers
+first_licensed,2023,82,5,1796 licensed advisers
+first_licensed,2024,131,7,1796 licensed advisers
+first_licensed,2025,236,13,1796 licensed advisers
+first_licensed,2026,238,13,1796 licensed advisers
+phone_country,NZ,1095,72,1523 advisers with a phone on the register
+phone_country,AU,312,20,1523 advisers with a phone on the register
+phone_country,IN,35,2,1523 advisers with a phone on the register
+phone_country,CN,20,1,1523 advisers with a phone on the register
+phone_country,PH,7,0,1523 advisers with a phone on the register
+phone_country,HK,7,0,1523 advisers with a phone on the register
+phone_country,CA,7,0,1523 advisers with a phone on the register
+phone_country,ZA,6,0,1523 advisers with a phone on the register
+phone_country,AE,4,0,1523 advisers with a phone on the register
+phone_country,GB,4,0,1523 advisers with a phone on the register
+phone_country,MY,3,0,1523 advisers with a phone on the register
+phone_country,LK,3,0,1523 advisers with a phone on the register
+phone_country,TH,3,0,1523 advisers with a phone on the register
+phone_country,DE,2,0,1523 advisers with a phone on the register
+phone_country,KR,2,0,1523 advisers with a phone on the register
+phone_country,WS,2,0,1523 advisers with a phone on the register
+phone_country,FJ,1,0,1523 advisers with a phone on the register
+phone_country,PK,1,0,1523 advisers with a phone on the register
+phone_country,US,1,0,1523 advisers with a phone on the register
+phone_country,IT,1,0,1523 advisers with a phone on the register
+phone_country,IL,1,0,1523 advisers with a phone on the register
+phone_country,ID,1,0,1523 advisers with a phone on the register
+phone_country,JO,1,0,1523 advisers with a phone on the register
+phone_country,NR,1,0,1523 advisers with a phone on the register
+phone_country,BR,1,0,1523 advisers with a phone on the register
+phone_country,SG,1,0,1523 advisers with a phone on the register
+phone_country,VN,1,0,1523 advisers with a phone on the register
+city,Auckland,813,71,1150 advisers listing a New Zealand city
+city,Christchurch,107,9,1150 advisers listing a New Zealand city
+city,Hamilton,88,8,1150 advisers listing a New Zealand city
+city,Wellington,62,5,1150 advisers listing a New Zealand city
+city,Tauranga,24,2,1150 advisers listing a New Zealand city
+city,Palmerston North,12,1,1150 advisers listing a New Zealand city
+city,Dunedin,7,1,1150 advisers listing a New Zealand city
+city,Rotorua,7,1,1150 advisers listing a New Zealand city
+city,Nelson,6,1,1150 advisers listing a New Zealand city
+city,Whanganui,5,0,1150 advisers listing a New Zealand city
+city,Whangarei,5,0,1150 advisers listing a New Zealand city
+city,Invercargill,5,0,1150 advisers listing a New Zealand city
+city,Napier,3,0,1150 advisers listing a New Zealand city
+city,New Plymouth,3,0,1150 advisers listing a New Zealand city
+city,Gisborne,3,0,1150 advisers listing a New Zealand city
+first_licensed_band,Before 2012,248,14,1796 licensed advisers
+first_licensed_band,2012–2016,384,21,1796 licensed advisers
+first_licensed_band,2017–2021,410,23,1796 licensed advisers
+first_licensed_band,2022–2024,280,16,1796 licensed advisers
+first_licensed_band,2025,236,13,1796 licensed advisers
+first_licensed_band,2026 so far,238,13,1796 licensed advisers
+practice_size,1 adviser,1401,91,1544 practices
+practice_size,2–4 advisers,134,9,1544 practices
+practice_size,5–9 advisers,8,1,1544 practices
+practice_size,10 or more,1,0,1544 practices
+website_language,Mandarin,147,17,878 adviser websites read
+website_language,Hindi,69,8,878 adviser websites read
+website_language,Tagalog,34,4,878 adviser websites read
+website_language,Punjabi,32,4,878 adviser websites read
+website_language,Vietnamese,30,3,878 adviser websites read
+website_language,Cantonese,24,3,878 adviser websites read
+website_language,Spanish,20,2,878 adviser websites read
+website_language,German,18,2,878 adviser websites read
+website_language,Korean,17,2,878 adviser websites read
+website_language,French,14,2,878 adviser websites read
+website_language,Afrikaans,14,2,878 adviser websites read
+website_language,Japanese,14,2,878 adviser websites read
+website_language,Thai,12,1,878 adviser websites read
+website_language,Farsi,11,1,878 adviser websites read
+website_language,Portuguese,9,1,878 adviser websites read
+website_language,Nepali,9,1,878 adviser websites read
+website_language,Italian,7,1,878 adviser websites read
+website_language,Arabic,6,1,878 adviser websites read
+website_language,Indonesian,6,1,878 adviser websites read
+website_language,Malay,5,1,878 adviser websites read
+website_language,Russian,5,1,878 adviser websites read
+website_language,Dutch,4,0,878 adviser websites read
+website_language,Gujarati,4,0,878 adviser websites read
+website_language,Urdu,4,0,878 adviser websites read
+website_language,Khmer,3,0,878 adviser websites read
+website_language,Mongolian,2,0,878 adviser websites read
+website_language,Hungarian,2,0,878 adviser websites read
+website_language,Maori,2,0,878 adviser websites read
+website_language,Sinhala,2,0,878 adviser websites read
+website_language,Tongan,2,0,878 adviser websites read
+website_language,Tamil,2,0,878 adviser websites read
+website_language,Swahili,1,0,878 adviser websites read
+website_language,Hebrew,1,0,878 adviser websites read
+website_language,Greek,1,0,878 adviser websites read
+website_language,Dari,1,0,878 adviser websites read
+website_language,Hokkien,1,0,878 adviser websites read
+website_language,Turkish,1,0,878 adviser websites read
+website_language,Lithuanian,1,0,878 adviser websites read
+website_language,Kannada,1,0,878 adviser websites read
+website_language,Lao,1,0,878 adviser websites read
+website_language,Burmese,1,0,878 adviser websites read
+website_language,Ukrainian,1,0,878 adviser websites read
+website_language,Fiji Hindi,1,0,878 adviser websites read
+website_language,Bengali,1,0,878 adviser websites read
+website_language,Marathi,1,0,878 adviser websites read
+website_service,Work Visas,776,92,848 adviser websites listing services
+website_service,Residency,734,87,848 adviser websites listing services
+website_service,Student Visas,733,86,848 adviser websites listing services
+website_service,Family Visas,690,81,848 adviser websites listing services
+website_service,Business/Investor,490,58,848 adviser websites listing services
+website_service,Visitor Visas,471,56,848 adviser websites listing services
+website_service,Employer Accreditation,239,28,848 adviser websites listing services
+website_service,Appeals,239,28,848 adviser websites listing services
